@@ -1,6 +1,6 @@
 {
   "$schema": "https://unpkg.com/wrangler/config-schema.json",
-  "name": "bus-131",
+  "name": "bus131",
   "compatibility_date": "2025-09-01",
   "main": "worker/index.ts",
   "assets": {
